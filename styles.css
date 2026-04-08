@@ -1,0 +1,28 @@
+.webheader{
+    text-align: center;
+}
+.lamine img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+body{
+    background-color: dimgray;
+}
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.projects h2{
+    text-decoration: underline;
+}
+.lamine img, .kane img , .dembele img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.project-grid{
+display:grid;
+grid-template-columns: repeat(3,1fr);
+gap:20px;
+}
